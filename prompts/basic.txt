@@ -1,0 +1,1 @@
+Ejecuta workflows/full_pipeline.md utilizando la oferta ubicada en job_offer.txt.

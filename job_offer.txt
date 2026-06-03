@@ -1,0 +1,41 @@
+En TCIT transformamos digitalmente a distintas organizaciones con software de calidad, sostenible e innovador, apoyándonos en metodologías ágiles y en tecnologías Cloud de última generación. En este rol de AI Engineer Junior, nos sumamos a proyectos de innovación tecnológica enfocados en agentes inteligentes, la integración de modelos de lenguaje (LLMs) y la automatización de procesos de negocio. Participarás en iniciativas donde el objetivo es construir soluciones basadas en Inteligencia Artificial que no solo funcionen, sino que aporten valor medible: mejoras de eficiencia, reducción de tiempos operativos y mejor experiencia para usuarios internos y externos. Además, trabajamos con partners tecnológicos y hemos desarrollado soluciones para múltiples rubros, incluyendo sistemas de gestión y plataformas de monitoreo; el foco del equipo de IA estará en llevar el “estado del arte” a casos reales, de manera escalable y segura.
+
+© getonbrd.com.
+Funciones principales
+Como AI Engineer Junior en TCIT, nuestro foco es que puedas aportar en la construcción de soluciones de Inteligencia Artificial aplicadas a automatización inteligente e integración de componentes avanzados en la nube.
+
+Participar en el desarrollo de soluciones con agentes inteligentes, orientadas a orquestar tareas y flujos de trabajo.
+Integrar LLMs en aplicaciones y automatizaciones, asegurando buen desempeño, mantenibilidad y trazabilidad del flujo de ejecución.
+Implementar y consumir servicios en Google Cloud Platform (GCP), apoyando despliegues y mejoras iterativas.
+Colaborar en el diseño técnico de automatizaciones: definición de requerimientos, modelado del flujo, y programación de las piezas necesarias.
+Apoyar la construcción de pipelines y componentes para procesamiento, orquestación y ejecución de tareas basadas en IA.
+Documentar avances, decisiones técnicas y aprendizajes del equipo para acelerar la entrega y facilitar la continuidad del trabajo.
+Participar activamente en metodologías ágiles: estimaciones, revisiones, planificación y retrospectivas, alineando resultados con el objetivo del proyecto.
+Perfil requerido
+Buscamos un/a AI Engineer Junior motivado/a por el desarrollo de soluciones basadas en Inteligencia Artificial y automatización inteligente. Queremos que tengas una base sólida para integrarte a proyectos donde se construyen capacidades de agentes e integraciones con LLMs, apoyándote en prácticas modernas y trabajo colaborativo.
+
+Experiencia y formación
+
+Experiencia de al menos 1 año en desarrollo relacionado con automatización, APIs, integración de servicios o proyectos de software aplicados a IA.
+Motivado/a por el desarrollo de soluciones basadas en Inteligencia Artificial y automatización inteligente,
+Conocimientos en Google Cloud Platform (GCP) y/o experiencia inicial desarrollando y desplegando componentes en dicho entorno.
+Experiencia inicial en desarrollo agéntico (por ejemplo, prototipos o implementación de flujos con agentes).
+Competencias personales
+
+Curiosidad y mentalidad de aprendizaje: te motivan los desafíos y disfrutas experimentar con enfoques para mejorar resultados.
+Colaboración: nos gusta trabajar en equipo, compartir contexto y aprender de revisiones y retroalimentación.
+Responsabilidad: te tomas en serio la calidad, el seguimiento de tareas y la entrega con foco en el objetivo.
+Si te entusiasma construir soluciones con impacto real y formar parte de un equipo que impulsa la revolución digital desde la nube, te invitamos a postular.
+
+GETONBRD Job ID: 61483
+Condiciones
+Teletrabajo opcional
+Algunos días puedes trabajarlos desde tu casa.
+Computadora
+TCIT proporciona una computadora para tu trabajo.
+Bebidas y snacks
+TCIT ofrece algunas bebidas y snacks de libre disposición en la oficina.
+Política de trabajo remoto
+ Híbrido
+
+Se trabaja algunos días de forma remota y otros en la oficina en Santiago (Chile).
